@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="sapphirestats.sapphirestatsreact.Interruptionform">
+      <class name="sapphirestats.sapphirestatsreact.Refusalform">
         <methods>
           <include name="createinterruption"/>
         </methods>
-      </class> <!-- sapphirestats.sapphirestatsreact.Interruptionform -->
+      </class> <!-- sapphirestats.sapphirestatsreact.Refusalform -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
